@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#FFCE93D8</color>
+    <color name="purple_500">#FFAB47BC</color>
+    <color name="purple_700">#FF8E24AA</color>
+    <color name="teal_200">#FF80CBC4</color>
+    <color name="teal_700">#FF00897B</color>
+
+    <!-- Secondary Colors -->
+    <color name="red_700">#FFE57373</color>
+    <color name="yellow_600">#FFFFD54F</color>
+
+    <!-- Neutral Colors -->
+    <color name="black">#FFFFFFFF</color>
+    <color name="white">#FF000000</color>
+    <color name="gray_50">#FF1F1F1F</color>
+    <color name="gray_100">#FF2A2A2A</color>
+    <color name="gray_200">#FF363636</color>
+    <color name="gray_300">#FF4F4F4F</color>
+    <color name="gray_400">#FF6C6C6C</color>
+    <color name="gray_500">#FF8B8B8B</color>
+    <color name="gray_600">#FFAAAAAA</color>
+    <color name="gray_700">#FFCCCCCC</color>
+    <color name="gray_800">#FFE0E0E0</color>
+    <color name="gray_900">#FFF5F5F5</color>
+
+    <!-- Background Colors -->
+    <color name="light_purple">#FF4A148C</color>
+    <color name="light_teal">#FF004D40</color>
+
+    <!-- Status Badge Colors -->
+    <color name="status_plan">#FFCE93D8</color>
+    <color name="status_watching">#FF81D4FA</color>
+    <color name="status_completed">#FFA5D6A7</color>
+    <color name="status_dropped">#FFEF9A9A</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_color">@color/purple_700</color>
+    <color name="rating_color">#FFFFB300</color>
+
+    <!-- Chip Colors -->
+    <color name="chip_selected">#FFAB47BC</color>
+    <color name="chip_unselected">#FF4F4F4F</color>
+
+</resources>
